@@ -1,0 +1,13 @@
+body{margin:0;font-family:system-ui,sans-serif;background:#eef4f8;color:#14283a}
+main{max-width:34rem;margin:auto;padding:1rem}
+section{background:#fff;padding:1rem;margin-bottom:1rem;border-top:4px solid #1d6fa5}
+label{display:block;margin-bottom:.3rem}
+input,select,button{font:inherit;padding:.5rem}
+input{width:60%}
+button[aria-pressed=true]{background:#1d6fa5;color:#fff}
+#weather{font-size:1.2rem}
+#message,.error{color:#a12020}
+ul{list-style:none;padding:0}
+li{display:flex;gap:.5rem;align-items:center;padding:.4rem 0;border-bottom:1px solid #ddd}
+li span{flex:1;overflow-wrap:anywhere}
+li.done span{text-decoration:line-through;color:#667}

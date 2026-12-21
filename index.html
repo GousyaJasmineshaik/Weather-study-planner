@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weather &amp; Study Planner</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Weather &amp; Study Planner</h1>
+<section>
+  <label for="city">City (simulated weather)</label>
+  <select id="city">
+    <option value="guntur">Guntur</option>
+    <option value="vijayawada">Vijayawada</option>
+    <option value="malformed">Test: malformed JSON</option>
+    <option value="missing">Test: missing file</option>
+  </select>
+  <p id="weather" role="status"></p>
+  <button id="retry" hidden>Retry</button>
+</section>
+<section>
+  <form id="form">
+    <label for="title">New study task</label>
+    <input id="title" maxlength="100" autocomplete="off">
+    <button>Add task</button>
+  </form>
+  <p id="message" role="alert"></p>
+  <div id="filters">
+    <button data-filter="all">All</button>
+    <button data-filter="open">Open</button>
+    <button data-filter="completed">Completed</button>
+  </div>
+  <ul id="list"></ul>
+</section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
